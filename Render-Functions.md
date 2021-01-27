@@ -16,3 +16,7 @@ function vector render(RangerDirection:vector){
 
 }
 ```
+
+### addPass(FunctionName:string, PassScreenCordinates)
+This function adds a render pass to the render passes.
+This adds the function after the last added pass.
