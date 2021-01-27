@@ -10,6 +10,9 @@ It is the first pass called in you entire raytracer.
 
 ```
 function vector render(RangerDirection:vector){
+    
+    return FinalColor # FinalColor will be the color drawn to the screen this vector goes from 0 - 1 instead of 0 - 255. For more information
+    # goto (Wiki page Not Found)
 
 }
 ```
